@@ -1,0 +1,4 @@
+item_id,order_id,product,qty,price
+1,101,Shoes,1,500
+2,102,Phone,1,900
+3,103,Laptop Bag,2,600
